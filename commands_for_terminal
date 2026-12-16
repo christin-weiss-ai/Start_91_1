@@ -1,0 +1,9 @@
+git remote remove origin # отвязать от чужого репозитория
+
+cd c/vbngh #смена директории
+
+pip3 install pytest # библиотека
+
+pip3 install --upgrade pip
+
+pip3 install -r requirements.txt # установка библиотек из файла
